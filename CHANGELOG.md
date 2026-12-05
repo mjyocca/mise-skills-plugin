@@ -5,6 +5,8 @@ are grouped into **Fixes**, **Enhancements**, and **Breaking Changes**.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-04
+
 ### Fixes
 
 - Package names that carry a repository path (the skills CLI's
